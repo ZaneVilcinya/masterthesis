@@ -1,0 +1,26 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [
+    {
+      "url": "AccountDuplicate.csv"
+    },
+    {
+      "url": "ContactDuplicate.csv"
+    },
+    {
+      "url": "Case.csv"
+    },
+    {
+      "url": "Contact.csv"
+    },
+    {
+      "url": "Account.csv"
+    },
+    {
+      "url": "EmailMessage.csv"
+    },
+    {
+      "url": "Knowledge__kav.csv"
+    }
+  ]
+}
