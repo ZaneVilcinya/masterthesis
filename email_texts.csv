@@ -1,0 +1,2521 @@
+ThesisExternalID,CaseExternalID,Sequence,Subject,TextBody
+EM-0001,CASE-0001,1,SSO login fails for all users after certificate renewal,"Hello support team,
+
+Since this morning none of our users can sign in through single sign-on. Our identity provider certificate was renewed yesterday evening and the new certificate was uploaded to the admin console, but every login attempt now ends with an 'invalid signature' error. About 250 users are affected and our support team cannot access customer records. We have tried re-uploading the certificate and clearing the browser cache without success. Please treat this as urgent, as our whole operations team is blocked.
+
+Best regards,
+IT administration"
+EM-0002,CASE-0002,1,API returns 500 errors on bulk record updates,"Hi,
+
+Our nightly integration updates around 5,000 records through the bulk API endpoint. Since Monday, roughly every third batch fails with an HTTP 500 error and no further details in the response body. Smaller batches of 100 records seem to work, but the job now takes several hours instead of 20 minutes. We have not changed anything in the integration on our side. Could you check the server logs for these requests and tell us whether there is a known issue?
+
+Kind regards,
+Operations team"
+EM-0003,CASE-0002,2,Re: API returns 500 errors on bulk record updates,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the number of affected users and the steps to reproduce the issue? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0004,CASE-0003,1,Payroll export job fails with validation error,"Dear support team,
+
+We have submitted a request regarding the following: payroll export job fails with validation error. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+Platform administrator"
+EM-0005,CASE-0003,2,Re: Payroll export job fails with validation error,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us any error messages or screenshots and the browser or app version used? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0006,CASE-0003,3,Re: Payroll export job fails with validation error,"Hello,
+
+Thank you. We have attached the details you asked for, including the error messages we see. Could you please give us an estimate of when this will be resolved?
+
+Regards,
+Platform administrator"
+EM-0007,CASE-0004,1,Dashboard widgets not loading in production,"Hello,
+
+Several widgets on our main management dashboard show a loading spinner and never display data. The issue affects the revenue, pipeline and open tickets widgets, while the other widgets load normally. It started after yesterday's release and happens in all browsers we tested. Our leadership team uses this dashboard for the weekly review tomorrow morning. Please let us know whether this is related to the release and when a fix can be expected.
+
+Many thanks,
+Customer success team"
+EM-0008,CASE-0005,1,Webhook deliveries delayed by several hours,"Good morning,
+
+Webhook events for new orders are arriving in our system with a delay of three to five hours. Normally they arrive within seconds. Because of the delay, our warehouse team does not see new orders in time and shipments are being missed. The webhook endpoint on our side responds normally when we test it manually. Can you check whether there is a backlog in the event queue for our account?
+
+Regards,
+Finance team"
+EM-0009,CASE-0005,2,Re: Webhook deliveries delayed by several hours,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us the browser or app version used and the number of affected users? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0010,CASE-0006,1,Scheduled reports not sent since last release,"Hello support team,
+
+Our scheduled weekly reports have not been delivered since the last release. The schedules are still active in the reporting module and show the next run date, but no emails arrive and the run history is empty. We have about 30 scheduled reports used by different departments. We checked the spam folders and the email allow list. Please investigate why the scheduler is not running the reports.
+
+Best regards,
+HR team"
+EM-0011,CASE-0006,2,Re: Scheduled reports not sent since last release,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the time the issue started and any error messages or screenshots? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0012,CASE-0006,3,Re: Scheduled reports not sent since last release,"Hi,
+
+Thank you for the quick reply. We have attached the details you asked for, including the error messages we see. We would appreciate an update as soon as possible.
+
+Thank you in advance,
+HR team"
+EM-0013,CASE-0007,1,Data sync with ERP integration stuck in queue,"Hi,
+
+The synchronization between our ERP system and the platform has been stuck since yesterday afternoon. The integration monitor shows 1,200 records in the queue with the status 'pending' and the number is not decreasing. Invoices and customer updates from the ERP are therefore missing in the platform. We restarted the connector as described in the documentation, but nothing changed. Please help us get the queue moving again, as month-end closing starts on Monday.
+
+Kind regards,
+Project team"
+EM-0014,CASE-0008,1,Invoice payment status not updating,"Dear support team,
+
+We have submitted a request regarding the following: invoice payment status not updating. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+IT administration"
+EM-0015,CASE-0008,2,Re: Invoice payment status not updating,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us any error messages or screenshots and the browser or app version used? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0016,CASE-0009,1,Mobile app crashes on login for Android users,"Hello,
+
+The mobile app closes immediately after entering credentials on Android devices. The issue started after the latest app update and affects all Android users in our team, while iOS users can log in normally. We have tried reinstalling the app and clearing its data. Our field technicians rely on the app to view service orders on site. Please let us know if there is a workaround until a fix is released.
+
+Many thanks,
+Operations team"
+EM-0017,CASE-0009,2,Re: Mobile app crashes on login for Android users,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us the steps to reproduce the issue and the time the issue started? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0018,CASE-0009,3,Re: Mobile app crashes on login for Android users,"Good morning,
+
+As requested, we have attached the details you asked for, including the error messages we see. Is there anything else we should check on our side in the meantime?
+
+Best regards,
+Operations team"
+EM-0019,CASE-0010,1,Users locked out after password policy change,"Good morning,
+
+After we changed the password policy to require 14 characters, around 40 users were locked out of their accounts. They did not receive any prompt to update their password and now get an 'account locked' message when trying to log in. Unlocking the accounts manually in the admin console works only until the next login attempt. We need a way to force a password reset for these users without locking them out. Please advise how to proceed.
+
+Regards,
+Platform administrator"
+EM-0020,CASE-0011,1,Search returns outdated records,"Hello support team,
+
+The global search is returning records that were updated or deleted several days ago. For example, searching for a customer shows an old phone number that was changed last week, and deleted records still appear in the results. Opening the record directly shows the correct data. It seems the search index is not being refreshed. This is confusing our support agents, who rely on search to find customer information quickly.
+
+Best regards,
+Customer success team"
+EM-0021,CASE-0011,2,Re: Search returns outdated records,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the time the issue started and any error messages or screenshots? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0022,CASE-0012,1,Address import creates duplicate locations,"Hi,
+
+We have submitted a request regarding the following: address import creates duplicate locations. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+Finance team"
+EM-0023,CASE-0012,2,Re: Address import creates duplicate locations,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the number of affected users and the steps to reproduce the issue? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0024,CASE-0012,3,Re: Address import creates duplicate locations,"Dear support team,
+
+Here are the details you asked for. We have attached the details you asked for, including the error messages we see. Please let us know if you need anything else.
+
+Many thanks,
+Finance team"
+EM-0025,CASE-0013,1,File uploads fail above 10 MB,"Dear support team,
+
+Uploading files larger than 10 MB fails with the message 'upload interrupted'. Our contract states a file size limit of 50 MB, and larger uploads worked until last week. The issue occurs in all browsers and on different networks. Our project teams need to upload design files that are often between 15 and 40 MB. Please check whether the upload limit was changed and restore the agreed limit.
+
+Thank you in advance,
+HR team"
+EM-0026,CASE-0014,1,Audit log missing entries for admin actions,"Hello,
+
+During an internal audit we found that several administrator actions are missing from the audit log. Changes to user roles made on the 2nd and 5th of this month are not recorded, although we can see the changed roles on the user records. Our compliance team requires a complete audit trail for all permission changes. We need to understand why these entries are missing and whether the data can be recovered. Please treat this as high priority.
+
+Many thanks,
+Project team"
+EM-0027,CASE-0014,2,Re: Audit log missing entries for admin actions,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us the steps to reproduce the issue and the time the issue started? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0028,CASE-0015,1,Two-factor authentication codes not received,"Good morning,
+
+Users are not receiving two-factor authentication codes by text message. Codes sent by email arrive normally, but about half of our users have only text message configured. The issue started this morning and affects users with phone numbers in different countries. Without the codes, these users cannot log in at all. Can you check whether there is a problem with the text message provider?
+
+Regards,
+IT administration"
+EM-0029,CASE-0015,2,Re: Two-factor authentication codes not received,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us the browser or app version used and the number of affected users? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0030,CASE-0015,3,Re: Two-factor authentication codes not received,"Hello support team,
+
+Just following up on this request. We have attached the details you asked for, including the error messages we see. This is still important for our team.
+
+Kind regards,
+IT administration"
+EM-0031,CASE-0016,1,Workflow automation triggers twice,"Hello support team,
+
+One of our workflow automations runs twice for every new record. The automation sends a welcome email to new customers and creates a follow-up task, so customers now receive two identical emails and our team gets duplicate tasks. The workflow configuration has not changed and shows only one trigger. The issue started after the platform update on Tuesday. Please investigate and let us know how to stop the duplicate runs.
+
+Best regards,
+Operations team"
+EM-0032,CASE-0017,1,Employee onboarding form rejected,"Hi,
+
+We have submitted a request regarding the following: employee onboarding form rejected. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+Platform administrator"
+EM-0033,CASE-0017,2,Re: Employee onboarding form rejected,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the number of affected users and the steps to reproduce the issue? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0034,CASE-0018,1,Performance degradation during peak hours,"Dear support team,
+
+Between 9:00 and 11:00 every morning the platform becomes very slow. Opening a record takes up to 20 seconds and saving changes often times out. Outside these hours the performance is normal. Our team of 120 agents works mainly in the morning, so the slowdown affects most of our daily work. Please investigate whether our account has reached a resource limit or whether there is a general performance issue.
+
+Thank you in advance,
+Customer success team"
+EM-0035,CASE-0018,2,Re: Performance degradation during peak hours,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us any error messages or screenshots and the browser or app version used? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0036,CASE-0018,3,Re: Performance degradation during peak hours,"Hello,
+
+Thank you. We have attached the details you asked for, including the error messages we see. Could you please give us an estimate of when this will be resolved?
+
+Regards,
+Customer success team"
+EM-0037,CASE-0019,1,Custom fields disappeared after sandbox refresh,"Hello,
+
+After refreshing our test environment, eight custom fields on the customer object are missing. The fields still exist in production, and the refresh was supposed to copy the full configuration. Our development team needs these fields to test the next integration release. We have checked the field permissions and the page layouts. Please help us understand why the fields were not copied and how to restore them.
+
+Many thanks,
+Finance team"
+EM-0038,CASE-0020,1,Single user cannot access shared workspace,"Good morning,
+
+One user in our finance team cannot open the shared workspace, while all other team members can. The user gets the message 'you do not have access to this resource' although they are a member of the workspace group. We have removed and added the user to the group again and compared their permissions with a colleague who has access. The user needs the workspace for the quarterly reporting. Please check what is blocking the access.
+
+Regards,
+HR team"
+EM-0039,CASE-0020,2,Re: Single user cannot access shared workspace,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us the browser or app version used and the number of affected users? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0040,CASE-0021,1,Maintenance banner shown outside maintenance window,"Hello support team,
+
+The login page displayed a maintenance banner although no maintenance was scheduled. Users were confused and some did not try to log in.
+
+Best regards,
+Project team"
+EM-0041,CASE-0022,1,CSV export contained wrong date format,"Hi,
+
+Dates in the CSV export were in month-day-year format instead of day-month-year. This caused errors when importing the file into our accounting system.
+
+Kind regards,
+IT administration"
+EM-0042,CASE-0023,1,Email notifications delivered to spam,"Dear support team,
+
+System notification emails were landing in the spam folder for all users in our company. We had to ask users to check spam for task assignments.
+
+Thank you in advance,
+Operations team"
+EM-0043,CASE-0024,1,API rate limit reached unexpectedly,"Hello,
+
+Our integration reached the API rate limit although the number of calls was well below our plan limit. Requests were rejected for about two hours.
+
+Many thanks,
+Platform administrator"
+EM-0044,CASE-0025,1,Charts not displayed correctly in dark mode,"Good morning,
+
+Chart colors were not visible when dark mode was enabled. Lines and labels blended into the background.
+
+Regards,
+Customer success team"
+EM-0045,CASE-0026,1,Session timeout too short after update,"Hello support team,
+
+After the update, users were logged out after five minutes of inactivity instead of the configured 60 minutes.
+
+Best regards,
+Finance team"
+EM-0046,CASE-0027,1,Duplicate notifications for task assignments,"Hi,
+
+Users received two notifications for every task assigned to them. The duplicates appeared both in the app and by email.
+
+Kind regards,
+HR team"
+EM-0047,CASE-0028,1,Report filter not saving,"Dear support team,
+
+Filters added to a saved report were lost after closing the report. The report always opened with the default filters.
+
+Thank you in advance,
+Project team"
+EM-0048,CASE-0029,1,Slow page load in Firefox,"Hello,
+
+Pages loaded very slowly in Firefox while other browsers worked normally. Loading the case list took more than 30 seconds.
+
+Many thanks,
+IT administration"
+EM-0049,CASE-0030,1,Calendar sync showed wrong time zone,"Good morning,
+
+Meetings synced from the calendar appeared one hour later than scheduled. The issue started after the change to daylight saving time.
+
+Regards,
+Operations team"
+EM-0050,CASE-0031,1,Broken link in in-app help,"Hello support team,
+
+The help link on the reports page led to a page that no longer exists. Users could not find the instructions for creating reports.
+
+Best regards,
+Platform administrator"
+EM-0051,CASE-0032,1,User invitation email expired immediately,"Hi,
+
+Invitation emails for new users showed the message 'link expired' when opened, even when opened right after sending.
+
+Kind regards,
+Customer success team"
+EM-0052,CASE-0033,1,Bulk delete removed fewer records than expected,"Dear support team,
+
+A bulk delete of 500 outdated records removed only 320 of them. The remaining records showed no error message.
+
+Thank you in advance,
+Finance team"
+EM-0053,CASE-0034,1,Refund for duplicate subscription charge,"Hello,
+
+We have submitted a request regarding the following: refund for duplicate subscription charge. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Many thanks,
+HR team"
+EM-0054,CASE-0035,1,Integration token expired,"Good morning,
+
+The access token for our marketing integration expired and the data sync stopped. We were not notified before the expiry.
+
+Regards,
+Project team"
+EM-0055,CASE-0036,1,Dashboard showed zero values for previous day,"Hello support team,
+
+The daily dashboard showed zero values for all metrics of the previous day, although the underlying records were present.
+
+Best regards,
+IT administration"
+EM-0056,CASE-0037,1,Attachment previews not rendering,"Hi,
+
+Previews of PDF attachments showed a blank page. Downloading the files worked normally.
+
+Kind regards,
+Operations team"
+EM-0057,CASE-0038,1,Permission error when editing team settings,"Dear support team,
+
+Team administrators received a permission error when changing team settings, although they had the administrator role.
+
+Thank you in advance,
+Platform administrator"
+EM-0058,CASE-0039,1,Mobile push notifications not arriving,"Hello,
+
+Push notifications stopped arriving on mobile devices. Notifications in the web app worked as expected.
+
+Many thanks,
+Customer success team"
+EM-0059,CASE-0040,1,Data import stopped at 80 percent,"Good morning,
+
+A data import of customer records stopped at 80 percent without an error message. The import status stayed at 'in progress'.
+
+Regards,
+Finance team"
+EM-0060,CASE-0041,1,Incorrect currency on usage report,"Hello support team,
+
+The monthly usage report showed amounts in US dollars instead of euros, which is the currency set for our account.
+
+Best regards,
+HR team"
+EM-0061,CASE-0042,1,Password reset link not working,"Hi,
+
+The password reset link sent by email led to an error page. Users could not reset their passwords themselves.
+
+Kind regards,
+Project team"
+EM-0062,CASE-0043,1,Navigation menu missing for new users,"Dear support team,
+
+Newly created users did not see the navigation menu after logging in. Existing users were not affected.
+
+Thank you in advance,
+IT administration"
+EM-0063,CASE-0044,1,Webhook signature validation failed,"Hello,
+
+Our endpoint rejected webhook events because the signature validation failed. The shared secret had not been changed on our side.
+
+Many thanks,
+Operations team"
+EM-0064,CASE-0045,1,Exported PDF missing page numbers,"Good morning,
+
+PDF exports of reports were missing page numbers, which our auditors require for printed copies.
+
+Regards,
+Platform administrator"
+EM-0065,CASE-0046,1,Status page did not reflect ongoing outage,"Hello support team,
+
+The status page showed all systems operational during an outage that affected our login for about an hour.
+
+Best regards,
+Customer success team"
+EM-0066,CASE-0047,1,Unable to remove deactivated user,"Hi,
+
+We could not remove a deactivated user from our account. The delete button returned the message 'operation not allowed'.
+
+Kind regards,
+Finance team"
+EM-0067,CASE-0048,1,Language setting reverted to English,"Dear support team,
+
+The interface language of several users reverted to English after each login, although they had selected German.
+
+Thank you in advance,
+HR team"
+EM-0068,CASE-0049,1,Storage quota warning shown incorrectly,"Hello,
+
+A storage quota warning appeared although our account used only 40 percent of the available storage.
+
+Many thanks,
+Project team"
+EM-0069,CASE-0050,1,Comments not visible to external collaborators,"Good morning,
+
+Comments added to shared records were not visible to external collaborators, although sharing was enabled for them.
+
+Regards,
+IT administration"
+EM-0070,CASE-0051,1,How to set up role-based access for a new team,"Hello support team,
+
+We are creating a new customer success team and need to give its members access to customer records but not to billing data. We looked at the roles and permission sets in the admin console, but it is not clear which settings control access to billing objects. We also want team leads to have more access than regular members. Could you explain the recommended way to set this up? A short step-by-step guide would help our administrator.
+
+Best regards,
+Operations team"
+EM-0071,CASE-0051,2,Re: How to set up role-based access for a new team,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the exact setting or page you are working with and the result you expect? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0072,CASE-0051,3,Re: How to set up role-based access for a new team,"Hi,
+
+Thank you for the quick reply. We have attached screenshots of our current settings. We would appreciate an update as soon as possible.
+
+Thank you in advance,
+Operations team"
+EM-0073,CASE-0052,1,Need help configuring email-to-case for a second inbox,"Hi,
+
+We already use email-to-case for our main support inbox and now want to add a second inbox for partner requests. Cases from the partner inbox should go to a separate queue and get a different priority. We followed the help article but the new inbox does not create any cases yet. We are not sure whether the forwarding address or the routing settings are wrong. Please guide us through the correct configuration.
+
+Kind regards,
+Platform administrator"
+EM-0074,CASE-0053,1,How to update an employee's tax details in the HR module,"Dear support team,
+
+We have submitted a request regarding the following: how to update an employee's tax details in the HR module. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+Customer success team"
+EM-0075,CASE-0053,2,Re: How to update an employee's tax details in the HR module,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the result you expect and which user role you are logged in with? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0076,CASE-0054,1,Questions about exporting all customer data,"Hello,
+
+We need to export all of our customer data, including attachments, for an internal archive. The standard export only seems to include records and not files. We are also unsure how long the export takes for about 200,000 records and whether it affects platform performance. Is there a recommended way to do a full export, and can it be scheduled outside business hours? Any guidance on the file format would also help.
+
+Many thanks,
+Finance team"
+EM-0077,CASE-0054,2,Re: Questions about exporting all customer data,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us a screenshot of the current setup and the exact setting or page you are working with? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0078,CASE-0054,3,Re: Questions about exporting all customer data,"Good morning,
+
+As requested, we have attached screenshots of our current settings. Is there anything else we should check on our side in the meantime?
+
+Best regards,
+Finance team"
+EM-0079,CASE-0055,1,How to create a custom report on case resolution times,"Good morning,
+
+Our support manager wants a report showing the average resolution time per case category and per agent for the last quarter. We tried the standard case reports, but they do not include resolution time as a column. We are not sure whether we need a formula field or a different report type. Could you explain how to build this report? If there is a template we can start from, please let us know.
+
+Regards,
+HR team"
+EM-0080,CASE-0056,1,Setting up single sign-on with our identity provider,"Hello support team,
+
+We plan to switch our users from password login to single sign-on with our identity provider. We have the metadata file from the identity provider but are unsure which settings to use on the platform side. We also want to keep password login available for two administrator accounts as a fallback. Please explain the setup steps and anything we should test before enabling it for all users.
+
+Best regards,
+Project team"
+EM-0081,CASE-0056,2,Re: Setting up single sign-on with our identity provider,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the exact setting or page you are working with and the result you expect? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0082,CASE-0057,1,How to bulk update contact owners,"Hi,
+
+Two of our account managers are leaving, and we need to reassign about 1,500 contacts to their colleagues. Doing this one by one is not realistic. We have seen the mass transfer tool, but it only seems to work for accounts. Is there a way to update the owner of many contacts at once, ideally based on a filter? Please also tell us whether related tasks are transferred automatically.
+
+Kind regards,
+IT administration"
+EM-0083,CASE-0057,2,Re: How to bulk update contact owners,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us what you have already configured and a screenshot of the current setup? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0084,CASE-0057,3,Re: How to bulk update contact owners,"Dear support team,
+
+Here are the details you asked for. We have attached screenshots of our current settings. Please let us know if you need anything else.
+
+Many thanks,
+IT administration"
+EM-0085,CASE-0058,1,Changing the bank account for direct debit payments,"Dear support team,
+
+We have submitted a request regarding the following: changing the bank account for direct debit payments. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+Operations team"
+EM-0086,CASE-0059,1,How to restrict API access to specific IP addresses,"Hello,
+
+Our security team asked us to limit API access to our company network. We found the network access settings, but it is unclear whether they apply to API calls or only to browser logins. We also use a third-party integration hosted outside our network that must keep working. Could you explain how to restrict access by IP range and how to make an exception for the integration?
+
+Many thanks,
+Platform administrator"
+EM-0087,CASE-0059,2,Re: How to restrict API access to specific IP addresses,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us a screenshot of the current setup and the exact setting or page you are working with? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0088,CASE-0060,1,Need guidance on archiving old cases,"Good morning,
+
+We have about 80,000 closed cases older than five years and want to archive them to keep the case list fast. We do not want to delete them, as some may be needed for audits. Is there an archiving feature, or do we need to export and delete them? We would also like to know whether archived cases remain searchable. Please recommend an approach that fits our situation.
+
+Regards,
+Customer success team"
+EM-0089,CASE-0060,2,Re: Need guidance on archiving old cases,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us which user role you are logged in with and what you have already configured? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0090,CASE-0060,3,Re: Need guidance on archiving old cases,"Hello support team,
+
+Just following up on this request. We have attached screenshots of our current settings. This is still important for our team.
+
+Kind regards,
+Customer success team"
+EM-0091,CASE-0061,1,How to translate the customer portal into French,"Hello support team,
+
+We want to offer our customer portal in French in addition to English. We enabled French in the language settings, but most labels and help texts are still shown in English. We are not sure whether we need to translate the texts ourselves or whether translations are available. Could you explain the steps to fully translate the portal, including custom fields and email templates?
+
+Best regards,
+Finance team"
+EM-0092,CASE-0062,1,Updating the company address on invoices,"Hi,
+
+We have submitted a request regarding the following: updating the company address on invoices. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+HR team"
+EM-0093,CASE-0062,2,Re: Updating the company address on invoices,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us what you have already configured and a screenshot of the current setup? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0094,CASE-0063,1,How to set up automatic case assignment rules,"Dear support team,
+
+We want new cases to be assigned automatically to agents based on the product and the customer's region. At the moment a team lead assigns all cases manually, which delays the first response. We looked at assignment rules but are unsure how to combine product and region conditions. Could you provide an example configuration? We would also like to know how to handle cases that match no rule.
+
+Thank you in advance,
+Project team"
+EM-0095,CASE-0063,2,Re: How to set up automatic case assignment rules,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the result you expect and which user role you are logged in with? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0096,CASE-0063,3,Re: How to set up automatic case assignment rules,"Hello,
+
+Thank you. We have attached screenshots of our current settings. Could you please give us an estimate of when this will be resolved?
+
+Regards,
+Project team"
+EM-0097,CASE-0064,1,Connecting our helpdesk chat to the platform,"Hello,
+
+We would like chat conversations from our website to create cases in the platform automatically. The chat tool we use offers an integration, but we are not sure which authentication method to choose and which fields should be mapped. We also want the chat transcript to be attached to the case. Please explain the recommended setup and any limits we should be aware of.
+
+Many thanks,
+IT administration"
+EM-0098,CASE-0065,1,How to give external partners read-only access,"Good morning,
+
+We work with external implementation partners who need to see project records but should not be able to change them. We do not want to buy full licenses for them. Is there a license type or portal option for read-only external access? We would also like to know how to limit them to specific projects. Please describe the options and their differences.
+
+Regards,
+Operations team"
+EM-0099,CASE-0065,2,Re: How to give external partners read-only access,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us which user role you are logged in with and what you have already configured? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0100,CASE-0066,1,Setting up approval process for discounts,"Hello support team,
+
+Our sales team should not be able to give discounts above 15 percent without approval from a manager. We want the approval request to be sent automatically when a higher discount is entered. We started building an approval process but are unsure how to set the entry criteria and the approver. Could you explain the setup with an example? We also need the approval history to be visible on the record.
+
+Best regards,
+Platform administrator"
+EM-0101,CASE-0066,2,Re: Setting up approval process for discounts,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the exact setting or page you are working with and the result you expect? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0102,CASE-0066,3,Re: Setting up approval process for discounts,"Hi,
+
+Thank you for the quick reply. We have attached screenshots of our current settings. We would appreciate an update as soon as possible.
+
+Thank you in advance,
+Platform administrator"
+EM-0103,CASE-0067,1,Updating employee address and personal details in profile,"Hi,
+
+We have submitted a request regarding the following: updating employee address and personal details in profile. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+Customer success team"
+EM-0104,CASE-0068,1,How to monitor API usage across integrations,"Dear support team,
+
+We have five integrations connected to the platform and want to see how many API calls each one makes per day. The usage page only shows the total for our account. We would like to identify which integration is responsible for peaks in usage. Is there a way to see API usage per integration or per user? Please explain the available monitoring options.
+
+Thank you in advance,
+Finance team"
+EM-0105,CASE-0068,2,Re: How to monitor API usage across integrations,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the result you expect and which user role you are logged in with? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0106,CASE-0069,1,Creating a template for recurring customer emails,"Hello,
+
+Our team sends the same onboarding email to every new customer with a few personalized details. We want to create a template that fills in the customer name, contract start date and assigned account manager automatically. We found the email template editor but are unsure how to insert dynamic fields. Could you explain how to build such a template and use it from a customer record?
+
+Many thanks,
+HR team"
+EM-0107,CASE-0069,2,Re: Creating a template for recurring customer emails,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us a screenshot of the current setup and the exact setting or page you are working with? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0108,CASE-0069,3,Re: Creating a template for recurring customer emails,"Good morning,
+
+As requested, we have attached screenshots of our current settings. Is there anything else we should check on our side in the meantime?
+
+Best regards,
+HR team"
+EM-0109,CASE-0070,1,How to enable audit trail for field changes,"Good morning,
+
+Our compliance team needs to track changes to selected fields, such as contract value and payment terms, including who changed them and when. We found the field history setting, but it is limited to a certain number of fields per object. We would like to know whether there is a way to track more fields and how long the history is kept. Please explain the options.
+
+Regards,
+Project team"
+EM-0110,CASE-0071,1,How to reset a user's password,"Hello support team,
+
+We needed to reset the password for a user who was locked out. Please explain where this option is in the admin console.
+
+Best regards,
+IT administration"
+EM-0111,CASE-0072,1,Where to find the API documentation,"Hi,
+
+Our developer asked where to find the current API documentation and examples for authentication.
+
+Kind regards,
+Operations team"
+EM-0112,CASE-0073,1,How to add a new user,"Dear support team,
+
+We wanted to add a new employee as a user and assign them to the support team.
+
+Thank you in advance,
+Platform administrator"
+EM-0113,CASE-0074,1,Changing the default time zone,"Hello,
+
+We needed to change the default time zone of our account from UTC to Central European Time.
+
+Many thanks,
+Customer success team"
+EM-0114,CASE-0075,1,How to export a report to Excel,"Good morning,
+
+A team lead asked how to export a report to Excel with the current filters applied.
+
+Regards,
+Finance team"
+EM-0115,CASE-0076,1,Adding a logo to the customer portal,"Hello support team,
+
+We wanted to add our company logo to the header of the customer portal.
+
+Best regards,
+HR team"
+EM-0116,CASE-0077,1,How to create a new case queue,"Hi,
+
+We needed a new queue for billing questions and wanted to know how to create it.
+
+Kind regards,
+Project team"
+EM-0117,CASE-0078,1,Enabling dark mode for all users,"Dear support team,
+
+We asked whether dark mode can be enabled for all users by default.
+
+Thank you in advance,
+IT administration"
+EM-0118,CASE-0079,1,How to delete a test record,"Hello,
+
+We created test records during setup and wanted to know how to delete them safely.
+
+Many thanks,
+Operations team"
+EM-0119,CASE-0080,1,Setting up email signatures,"Good morning,
+
+Our agents asked how to add a personal email signature to replies sent from cases.
+
+Regards,
+Platform administrator"
+EM-0120,CASE-0081,1,How to merge duplicate accounts,"Hello support team,
+
+We found two accounts for the same customer and needed instructions for merging them.
+
+Best regards,
+Customer success team"
+EM-0121,CASE-0082,1,Changing the subscription plan,"Hi,
+
+We wanted to know how to upgrade our subscription to the next plan.
+
+Kind regards,
+Finance team"
+EM-0122,CASE-0083,1,How to add a field to the case layout,"Dear support team,
+
+We created a new field and wanted it to appear on the case page.
+
+Thank you in advance,
+HR team"
+EM-0123,CASE-0084,1,Where to see login history,"Hello,
+
+Our administrator needed to check the login history of a specific user.
+
+Many thanks,
+Project team"
+EM-0124,CASE-0085,1,Updating the bank account for invoices,"Good morning,
+
+We have submitted a request regarding the following: updating the bank account for invoices. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Regards,
+IT administration"
+EM-0125,CASE-0086,1,How to create a dashboard,"Hello support team,
+
+A manager asked how to create a dashboard from existing reports.
+
+Best regards,
+Operations team"
+EM-0126,CASE-0087,1,Configuring notification settings,"Hi,
+
+Users wanted to reduce the number of email notifications they receive.
+
+Kind regards,
+Platform administrator"
+EM-0127,CASE-0088,1,How to import contacts from a spreadsheet,"Dear support team,
+
+We needed to import 300 contacts from a spreadsheet and asked for the correct file format.
+
+Thank you in advance,
+Customer success team"
+EM-0128,CASE-0089,1,Changing the language of the interface,"Hello,
+
+A user wanted to switch their interface language to German.
+
+Many thanks,
+Finance team"
+EM-0129,CASE-0090,1,How to share a report with another team,"Good morning,
+
+We wanted to share a report with the finance team without giving them edit rights.
+
+Regards,
+HR team"
+EM-0130,CASE-0091,1,Setting up a holiday calendar for SLAs,"Hello support team,
+
+We needed to add public holidays so that they are excluded from SLA calculations.
+
+Best regards,
+Project team"
+EM-0131,CASE-0092,1,How to deactivate a user,"Hi,
+
+An employee left the company and we wanted to deactivate their account without losing their records.
+
+Kind regards,
+IT administration"
+EM-0132,CASE-0093,1,Adding a picklist value,"Dear support team,
+
+We needed to add a new value to the case category picklist.
+
+Thank you in advance,
+Operations team"
+EM-0133,CASE-0094,1,How to set business hours,"Hello,
+
+We wanted to define our support business hours for case response times.
+
+Many thanks,
+Platform administrator"
+EM-0134,CASE-0095,1,Using keyboard shortcuts,"Good morning,
+
+An agent asked for a list of keyboard shortcuts available in the console.
+
+Regards,
+Customer success team"
+EM-0135,CASE-0096,1,How to clone a record,"Hello support team,
+
+We wanted to create a copy of an existing project record with the same settings.
+
+Best regards,
+Finance team"
+EM-0136,CASE-0097,1,Enabling two-factor authentication,"Hi,
+
+We wanted to require two-factor authentication for all administrators.
+
+Kind regards,
+HR team"
+EM-0137,CASE-0098,1,How to find archived files,"Dear support team,
+
+A user could not find files they uploaded last year and asked where archived files are stored.
+
+Thank you in advance,
+Project team"
+EM-0138,CASE-0099,1,Changing record ownership,"Hello,
+
+We needed to change the owner of a single account to another account manager.
+
+Many thanks,
+IT administration"
+EM-0139,CASE-0100,1,How to print a case summary,"Good morning,
+
+An agent wanted to print a case with its full history for a customer meeting.
+
+Regards,
+Operations team"
+EM-0140,CASE-0101,1,Clarification of SLA response times for critical incidents,"Hello support team,
+
+Our service agreement states that critical incidents receive a first response within one hour, but our last two critical tickets were answered after three and four hours. We would like to understand how the response time is measured and whether weekends are included. If the SLA was not met, we would like to know which service credits apply according to the agreement. Please also confirm which support level our contract currently includes.
+
+Best regards,
+Platform administrator"
+EM-0141,CASE-0101,2,Re: Clarification of SLA response times for critical incidents,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us your contract number and the billing period concerned? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0142,CASE-0102,1,Request to review uptime credits for last month,"Hi,
+
+Last month the platform was unavailable for about six hours in total due to two outages. According to our agreement, uptime below 99.9 percent entitles us to service credits. We have not received any information about credits on our latest invoice. Please review the uptime for our account for last month and confirm whether credits apply and how they will be calculated. We would like this reflected on the next invoice.
+
+Kind regards,
+Customer success team"
+EM-0143,CASE-0102,2,Re: Request to review uptime credits for last month,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the order form or amendment in question and the name of the contract owner? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0144,CASE-0102,3,Re: Request to review uptime credits for last month,"Dear support team,
+
+Here are the details you asked for. We have attached the relevant contract documents. Please let us know if you need anything else.
+
+Many thanks,
+Customer success team"
+EM-0145,CASE-0103,1,Contract signatory details for renewal documents,"Dear support team,
+
+We have submitted a request regarding the following: contract signatory details for renewal documents. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+Finance team"
+EM-0146,CASE-0104,1,Questions about contract renewal terms,"Hello,
+
+Our three-year service agreement ends in March and we are considering a renewal. We would like to understand whether the current pricing will be kept, whether there is a notice period for changes, and whether we can reduce the number of licenses at renewal. We also want to know if the renewal can be for one year instead of three. Please send us an overview of the renewal options.
+
+Many thanks,
+HR team"
+EM-0147,CASE-0104,2,Re: Questions about contract renewal terms,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us the name of the contract owner and your contract number? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0148,CASE-0105,1,Termination notice period for the service agreement,"Good morning,
+
+We are evaluating whether to end our service agreement after the current term. The agreement mentions a notice period, but we are unsure whether it is 60 or 90 days and whether notice must be given in writing. We also want to know what happens to our data after termination and how long it remains available for export. Please clarify the termination conditions before we make a decision.
+
+Regards,
+Project team"
+EM-0149,CASE-0105,2,Re: Termination notice period for the service agreement,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us the date of the event you are referring to and the order form or amendment in question? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0150,CASE-0105,3,Re: Termination notice period for the service agreement,"Hello support team,
+
+Just following up on this request. We have attached the relevant contract documents. This is still important for our team.
+
+Kind regards,
+Project team"
+EM-0151,CASE-0106,1,Request to add premium support to our contract,"Hello support team,
+
+Our team would like to upgrade from standard to premium support, mainly to get faster response times and a named support contact. We would like to know the price difference, whether the upgrade can start mid-term, and whether the premium SLA applies to tickets already open. Please send us a quote and the updated service level terms.
+
+Best regards,
+IT administration"
+EM-0152,CASE-0107,1,Data processing agreement for new subsidiary,"Hi,
+
+We are adding a subsidiary to our account and need to confirm that our data processing agreement also covers it. The subsidiary processes employee data and our legal team requires a signed agreement before they start using the platform. Please let us know whether the existing agreement can be extended or whether a new one is needed. We would also like to know which sub-processors are currently used.
+
+Kind regards,
+Operations team"
+EM-0153,CASE-0107,2,Re: Data processing agreement for new subsidiary,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the order form or amendment in question and the name of the contract owner? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0154,CASE-0108,1,Refund for unused licenses after downsizing,"Dear support team,
+
+We have submitted a request regarding the following: refund for unused licenses after downsizing. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+Platform administrator"
+EM-0155,CASE-0108,2,Re: Refund for unused licenses after downsizing,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the billing period concerned and the date of the event you are referring to? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0156,CASE-0108,3,Re: Refund for unused licenses after downsizing,"Hello,
+
+Thank you. We have attached the relevant contract documents. Could you please give us an estimate of when this will be resolved?
+
+Regards,
+Platform administrator"
+EM-0157,CASE-0109,1,Clarification of included storage in our plan,"Hello,
+
+Our contract says that our plan includes 'sufficient storage for normal use', but we have now received a warning that we are close to our storage limit. We would like to know the exact storage included in our agreement and the price of additional storage. We also want to understand whether attachments and backups count towards the limit. Please send us the relevant contract terms.
+
+Many thanks,
+Customer success team"
+EM-0158,CASE-0110,1,Request for a copy of the signed service agreement,"Good morning,
+
+We cannot find the signed copy of our current service agreement and the order form from last year. Our finance team needs them for the annual audit next week. Please send us a copy of the signed documents, including any amendments made since the original signature. We would also like to know whether the documents are available in the customer portal.
+
+Regards,
+Finance team"
+EM-0159,CASE-0110,2,Re: Request for a copy of the signed service agreement,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us the date of the event you are referring to and the order form or amendment in question? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0160,CASE-0111,1,Price increase announced for next contract year,"Hello support team,
+
+We received a notice that prices will increase by 12 percent from the next contract year. Our agreement mentions a maximum annual increase, but we are unsure whether it is 5 or 7 percent. We would like to understand how the increase complies with our contract. Please clarify which terms apply to our account and whether the increase can be reviewed.
+
+Best regards,
+HR team"
+EM-0161,CASE-0111,2,Re: Price increase announced for next contract year,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us your contract number and the billing period concerned? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0162,CASE-0111,3,Re: Price increase announced for next contract year,"Hi,
+
+Thank you for the quick reply. We have attached the relevant contract documents. We would appreciate an update as soon as possible.
+
+Thank you in advance,
+HR team"
+EM-0163,CASE-0112,1,Updating the legal address in our service agreement,"Hi,
+
+We have submitted a request regarding the following: updating the legal address in our service agreement. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+Project team"
+EM-0164,CASE-0113,1,Support hours for our time zone,"Dear support team,
+
+Our team works in Central European Time, but our agreement only mentions support hours as '8:00 to 18:00'. Most of our support requests come in during our morning, and we are unsure whether these hours refer to our time zone or yours. Please confirm the support hours that apply to our contract and whether extended hours are available for an additional fee.
+
+Thank you in advance,
+IT administration"
+EM-0165,CASE-0113,2,Re: Support hours for our time zone,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the billing period concerned and the date of the event you are referring to? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0166,CASE-0114,1,Service credits not applied after outage,"Hello,
+
+Two weeks ago we reported an outage that lasted about four hours and were told that service credits would be applied. The latest invoice does not show any credits. Please check whether the credits were approved and when they will appear. We would also like to know how service credits are calculated under our agreement.
+
+Many thanks,
+Operations team"
+EM-0167,CASE-0114,2,Re: Service credits not applied after outage,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us the name of the contract owner and your contract number? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0168,CASE-0114,3,Re: Service credits not applied after outage,"Good morning,
+
+As requested, we have attached the relevant contract documents. Is there anything else we should check on our side in the meantime?
+
+Best regards,
+Operations team"
+EM-0169,CASE-0115,1,Adding a second production environment to the contract,"Good morning,
+
+We would like to add a second production environment for our European operations. We need to know whether this requires a new agreement or an amendment, and how the pricing works for an additional environment. We also want the same SLA to apply to both environments. Please send us the options and a quote.
+
+Regards,
+Platform administrator"
+EM-0170,CASE-0116,1,Clarification of data retention after contract end,"Hello support team,
+
+Our legal team asked how long our data is kept after the service agreement ends. The agreement mentions a retention period but not whether backups are included. We also need to know whether we receive a confirmation when the data is deleted. Please clarify the data retention terms that apply to our account.
+
+Best regards,
+Customer success team"
+EM-0171,CASE-0116,2,Re: Clarification of data retention after contract end,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us your contract number and the billing period concerned? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0172,CASE-0117,1,Request to change billing contact and payment details,"Hi,
+
+We have submitted a request regarding the following: request to change billing contact and payment details. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+Finance team"
+EM-0173,CASE-0117,2,Re: Request to change billing contact and payment details,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the order form or amendment in question and the name of the contract owner? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0174,CASE-0117,3,Re: Request to change billing contact and payment details,"Dear support team,
+
+Here are the details you asked for. We have attached the relevant contract documents. Please let us know if you need anything else.
+
+Many thanks,
+Finance team"
+EM-0175,CASE-0118,1,Clarification of maintenance window terms,"Dear support team,
+
+We were informed about a planned maintenance window during our business hours next Wednesday. Our agreement states that maintenance is performed outside business hours, but it does not define these hours. We would like to understand whether this maintenance window complies with our agreement. Please also tell us how much advance notice we are entitled to.
+
+Thank you in advance,
+HR team"
+EM-0176,CASE-0119,1,Volume discount for adding 50 users,"Hello,
+
+We plan to add 50 more users next quarter and would like to know whether our agreement includes volume discounts. Our current pricing is per user, but we have heard that discounts apply above a certain number of licenses. Please send us the pricing tiers and confirm whether the discount would apply to all users or only to the new ones.
+
+Many thanks,
+Project team"
+EM-0177,CASE-0119,2,Re: Volume discount for adding 50 users,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us the name of the contract owner and your contract number? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0178,CASE-0120,1,Escalation path defined in the service agreement,"Good morning,
+
+We had a critical issue last week that was not resolved within the agreed time, and we were not sure how to escalate it. Our agreement mentions an escalation process but does not name any contacts. Please provide the escalation path that applies to our contract, including contact details and expected response times at each level.
+
+Regards,
+IT administration"
+EM-0179,CASE-0120,2,Re: Escalation path defined in the service agreement,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us the date of the event you are referring to and the order form or amendment in question? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0180,CASE-0120,3,Re: Escalation path defined in the service agreement,"Hello support team,
+
+Just following up on this request. We have attached the relevant contract documents. This is still important for our team.
+
+Kind regards,
+IT administration"
+EM-0181,CASE-0121,1,Copy of current price list,"Hello support team,
+
+We asked for a copy of the current price list for our plan.
+
+Best regards,
+Operations team"
+EM-0182,CASE-0122,1,Invoice frequency change,"Hi,
+
+We wanted to switch from monthly to annual invoicing.
+
+Kind regards,
+Platform administrator"
+EM-0183,CASE-0123,1,Confirmation of contract end date,"Dear support team,
+
+We needed confirmation of the end date of our current service agreement.
+
+Thank you in advance,
+Customer success team"
+EM-0184,CASE-0124,1,Adding licenses mid-term,"Hello,
+
+We wanted to add five licenses before the end of the current term.
+
+Many thanks,
+Finance team"
+EM-0185,CASE-0125,1,Purchase order number on invoices,"Good morning,
+
+Our finance team required our purchase order number on all invoices.
+
+Regards,
+HR team"
+EM-0186,CASE-0126,1,Question about late payment fees,"Hello support team,
+
+We asked whether late payment fees apply to invoices paid within 45 days.
+
+Best regards,
+Project team"
+EM-0187,CASE-0127,1,SLA document request,"Hi,
+
+We needed the current SLA document for an internal review.
+
+Kind regards,
+IT administration"
+EM-0188,CASE-0128,1,Change of contract owner,"Dear support team,
+
+Our contract owner left the company and we wanted to name a new one.
+
+Thank you in advance,
+Operations team"
+EM-0189,CASE-0129,1,VAT number update on invoices,"Hello,
+
+We wanted our new VAT number to appear on future invoices.
+
+Many thanks,
+Platform administrator"
+EM-0190,CASE-0130,1,Refund of duplicate payment,"Good morning,
+
+We have submitted a request regarding the following: refund of duplicate payment. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Regards,
+Customer success team"
+EM-0191,CASE-0131,1,Cancellation of add-on module,"Hello support team,
+
+We wanted to cancel an add-on module at the end of the current term.
+
+Best regards,
+Finance team"
+EM-0192,CASE-0132,1,Question about support languages,"Hi,
+
+We asked whether support is available in German under our agreement.
+
+Kind regards,
+HR team"
+EM-0193,CASE-0133,1,Confirmation of uptime for last quarter,"Dear support team,
+
+We needed confirmation of the platform uptime for the last quarter.
+
+Thank you in advance,
+Project team"
+EM-0194,CASE-0134,1,Request for security certificate,"Hello,
+
+Our security team requested the current security certification documents.
+
+Many thanks,
+IT administration"
+EM-0195,CASE-0135,1,Discount for non-profit organization,"Good morning,
+
+We asked whether a discount is available for non-profit organizations.
+
+Regards,
+Operations team"
+EM-0196,CASE-0136,1,Change from monthly to annual plan,"Hello support team,
+
+We wanted to move from a monthly plan to an annual plan at the next renewal.
+
+Best regards,
+Platform administrator"
+EM-0197,CASE-0137,1,Clarification of user definition,"Hi,
+
+We asked whether inactive users count towards our license total.
+
+Kind regards,
+Customer success team"
+EM-0198,CASE-0138,1,Sandbox environment included in plan,"Dear support team,
+
+We asked whether a test environment is included in our current plan.
+
+Thank you in advance,
+Finance team"
+EM-0199,CASE-0139,1,Payment terms extension,"Hello,
+
+We requested an extension of payment terms from 30 to 45 days.
+
+Many thanks,
+HR team"
+EM-0200,CASE-0140,1,Contract amendment for new entity name,"Good morning,
+
+Our company changed its legal name and we needed the contract amended.
+
+Regards,
+Project team"
+EM-0201,CASE-0141,1,Question about training included in contract,"Hello support team,
+
+We asked whether onboarding training is included in our agreement.
+
+Best regards,
+IT administration"
+EM-0202,CASE-0142,1,Invoice sent to wrong email address,"Hi,
+
+Invoices were sent to a former employee's email address and needed to be redirected.
+
+Kind regards,
+Operations team"
+EM-0203,CASE-0143,1,Downgrade of support level,"Dear support team,
+
+We wanted to downgrade from premium to standard support at renewal.
+
+Thank you in advance,
+Platform administrator"
+EM-0204,CASE-0144,1,Request for usage statement,"Hello,
+
+We needed a statement of our license usage for the past year.
+
+Many thanks,
+Customer success team"
+EM-0205,CASE-0145,1,Data location confirmation,"Good morning,
+
+We asked for confirmation that our data is stored in the European Union.
+
+Regards,
+Finance team"
+EM-0206,CASE-0146,1,Change of invoice currency,"Hello support team,
+
+We wanted our invoices to be issued in euros instead of US dollars.
+
+Best regards,
+HR team"
+EM-0207,CASE-0147,1,Question about API limits in contract,"Hi,
+
+We asked which API call limits are included in our plan.
+
+Kind regards,
+Project team"
+EM-0208,CASE-0148,1,Notice of planned price review,"Dear support team,
+
+We asked when the next price review for our contract will take place.
+
+Thank you in advance,
+IT administration"
+EM-0209,CASE-0149,1,Request for reference letter,"Hello,
+
+We asked for a reference letter confirming our customer relationship for a tender.
+
+Many thanks,
+Operations team"
+EM-0210,CASE-0150,1,Confirmation of renewal received,"Good morning,
+
+We wanted confirmation that our signed renewal documents were received.
+
+Regards,
+Platform administrator"
+EM-0211,CASE-0151,1,Request to create a new test environment,"Hello support team,
+
+We would like a new test environment for our upcoming integration project. It should be a copy of our production configuration but without customer data. Our developers need it by the beginning of next week to start testing. Please let us know whether the environment can be created with the current plan and how long the setup takes. We would also like access for three developer accounts.
+
+Best regards,
+Customer success team"
+EM-0212,CASE-0152,1,Restore deleted records from last week,"Hi,
+
+One of our users accidentally deleted about 200 customer records last Thursday. The records are no longer in the recycle bin. We need them restored with their related notes and attachments, as they include active customers. Please let us know whether a restore from backup is possible and whether it would overwrite any changes made since then.
+
+Kind regards,
+Finance team"
+EM-0213,CASE-0152,2,Re: Restore deleted records from last week,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the name of the responsible administrator and confirmation that the request is approved internally? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0214,CASE-0153,1,Provision accounts for new payroll administrators,"Dear support team,
+
+We have submitted a request regarding the following: provision accounts for new payroll administrators. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+HR team"
+EM-0215,CASE-0153,2,Re: Provision accounts for new payroll administrators,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the environment concerned and any deadlines we should be aware of? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0216,CASE-0153,3,Re: Provision accounts for new payroll administrators,"Hello,
+
+Thank you. The request has been approved internally. Could you please give us an estimate of when this will be resolved?
+
+Regards,
+HR team"
+EM-0217,CASE-0154,1,Enable the advanced analytics module,"Hello,
+
+We purchased the advanced analytics module last month, but it is still not available in our account. The order confirmation shows the module as active from the 1st. Our analysts are waiting to build their first reports. Please enable the module and confirm which user roles get access by default. We would also like to schedule a short introduction session if one is included.
+
+Many thanks,
+Project team"
+EM-0218,CASE-0155,1,Change our login domain to the new company name,"Good morning,
+
+Our company has rebranded and we would like to change our login domain to match the new name. All users currently log in through the old domain and some integrations use it as well. Please explain how the domain change is done, whether the old domain will keep redirecting, and how much notice users need. We would like to plan the change for a weekend.
+
+Regards,
+IT administration"
+EM-0219,CASE-0155,2,Re: Change our login domain to the new company name,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us any deadlines we should be aware of and the name of the responsible administrator? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0220,CASE-0156,1,Increase API call limit for data migration,"Hello support team,
+
+We are migrating data from our old system over the next two weeks and will exceed our daily API call limit. Please temporarily increase the limit for our account for the migration period. We expect around 500,000 calls per day. Let us know whether there is a cost for the temporary increase and whether it can start this Friday.
+
+Best regards,
+Operations team"
+EM-0221,CASE-0156,2,Re: Increase API call limit for data migration,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the preferred date for the change and the environment concerned? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0222,CASE-0156,3,Re: Increase API call limit for data migration,"Hi,
+
+Thank you for the quick reply. The request has been approved internally. We would appreciate an update as soon as possible.
+
+Thank you in advance,
+Operations team"
+EM-0223,CASE-0157,1,Set up a new integration user,"Hi,
+
+We need a dedicated user for our new warehouse integration. The user should have API access only and no access to the user interface. It should be able to read and update order records but not delete them. Please create the user or explain how we can set it up ourselves with the correct permissions. We would like it ready before the integration goes live next month.
+
+Kind regards,
+Platform administrator"
+EM-0224,CASE-0158,1,Update direct debit account for monthly invoices,"Dear support team,
+
+We have submitted a request regarding the following: update direct debit account for monthly invoices. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+Customer success team"
+EM-0225,CASE-0158,2,Re: Update direct debit account for monthly invoices,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the environment concerned and any deadlines we should be aware of? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0226,CASE-0159,1,Request to import historical support tickets,"Hello,
+
+We would like to import about 40,000 historical support tickets from our previous helpdesk system. The tickets are available as a CSV export with attachments in a separate folder. We need them linked to the correct customers in the platform. Please let us know whether your team can carry out the import or whether we should do it ourselves, and what file format is required.
+
+Many thanks,
+Finance team"
+EM-0227,CASE-0159,2,Re: Request to import historical support tickets,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us confirmation that the request is approved internally and the preferred date for the change? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0228,CASE-0159,3,Re: Request to import historical support tickets,"Good morning,
+
+As requested, the request has been approved internally. Is there anything else we should check on our side in the meantime?
+
+Best regards,
+Finance team"
+EM-0229,CASE-0160,1,Add custom domain for customer portal,"Good morning,
+
+We would like our customer portal to be available under our own domain instead of the default address. We have the domain ready and can update the DNS records. Please tell us which records we need to create and whether an SSL certificate is included. We would like to switch before our product launch at the end of the month.
+
+Regards,
+HR team"
+EM-0230,CASE-0161,1,Request data export for audit,"Hello support team,
+
+Our auditors requested an export of all user activity and permission changes for the last twelve months. We cannot find a way to export this data from the admin console. Please provide the export or explain how we can generate it ourselves. The auditors need the data in a spreadsheet format by the 20th.
+
+Best regards,
+Project team"
+EM-0231,CASE-0161,2,Re: Request data export for audit,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the preferred date for the change and the environment concerned? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0232,CASE-0162,1,Update shipping address for hardware tokens,"Hi,
+
+We have submitted a request regarding the following: update shipping address for hardware tokens. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+IT administration"
+EM-0233,CASE-0162,2,Re: Update shipping address for hardware tokens,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the name of the responsible administrator and confirmation that the request is approved internally? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0234,CASE-0162,3,Re: Update shipping address for hardware tokens,"Dear support team,
+
+Here are the details you asked for. The request has been approved internally. Please let us know if you need anything else.
+
+Many thanks,
+IT administration"
+EM-0235,CASE-0163,1,Activate additional language pack,"Dear support team,
+
+We would like to activate the Spanish language pack for our account. Our new team in Madrid will start using the platform next month and prefers to work in Spanish. Please let us know whether the language pack is included in our plan and how long activation takes. We also want to know whether customer-facing emails can be sent in Spanish.
+
+Thank you in advance,
+Operations team"
+EM-0236,CASE-0164,1,Request a dedicated IP address for email sending,"Hello,
+
+Some of our customers' email servers block messages sent from the platform. We would like to request a dedicated IP address for outgoing email so that we can manage our sender reputation. Please tell us whether this is available for our plan, what it costs and how long it takes to set up.
+
+Many thanks,
+Platform administrator"
+EM-0237,CASE-0164,2,Re: Request a dedicated IP address for email sending,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us confirmation that the request is approved internally and the preferred date for the change? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0238,CASE-0165,1,Extend storage capacity,"Good morning,
+
+We are close to our storage limit because of the many documents our project teams upload. Please add 500 GB of additional storage to our account. We would like to know the monthly cost and whether the extra storage can be added immediately. Our teams are currently unable to upload new files.
+
+Regards,
+Customer success team"
+EM-0239,CASE-0165,2,Re: Extend storage capacity,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us any deadlines we should be aware of and the name of the responsible administrator? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0240,CASE-0165,3,Re: Extend storage capacity,"Hello support team,
+
+Just following up on this request. The request has been approved internally. This is still important for our team.
+
+Kind regards,
+Customer success team"
+EM-0241,CASE-0166,1,Create sandbox copy with anonymized data,"Hello support team,
+
+For user training we need a copy of our production environment with realistic but anonymized data. Customer names, emails and phone numbers should be replaced. Please let us know whether you offer an anonymized copy and how long it would take to prepare. The training starts in three weeks.
+
+Best regards,
+Finance team"
+EM-0242,CASE-0167,1,Register new employee for system access,"Hi,
+
+We have submitted a request regarding the following: register new employee for system access. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+HR team"
+EM-0243,CASE-0167,2,Re: Register new employee for system access,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the name of the responsible administrator and confirmation that the request is approved internally? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0244,CASE-0168,1,Enable sandbox refresh outside regular schedule,"Dear support team,
+
+Our test environment is refreshed automatically every month, but we need an additional refresh this week. Our developers have finished a large configuration change in production and need to test the next release against it. Please trigger a manual refresh or explain how we can do it ourselves without waiting for the regular schedule.
+
+Thank you in advance,
+Project team"
+EM-0245,CASE-0168,2,Re: Enable sandbox refresh outside regular schedule,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the environment concerned and any deadlines we should be aware of? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0246,CASE-0168,3,Re: Enable sandbox refresh outside regular schedule,"Hello,
+
+Thank you. The request has been approved internally. Could you please give us an estimate of when this will be resolved?
+
+Regards,
+Project team"
+EM-0247,CASE-0169,1,Transfer account ownership to new administrator,"Hello,
+
+Our main administrator is leaving the company at the end of the month. We need to transfer the account ownership and all administrative rights to our new IT manager. Please explain the steps and documents required for the transfer. We want to make sure there is no period without an administrator.
+
+Many thanks,
+IT administration"
+EM-0248,CASE-0170,1,Request onboarding session for new team,"Good morning,
+
+We are adding a customer success team of 15 people who have not used the platform before. We would like to book an onboarding session covering case handling, reports and the knowledge base. Please let us know the available dates and whether the session can be held remotely. Ideally it should take place before the team starts working with customers.
+
+Regards,
+Operations team"
+EM-0249,CASE-0170,2,Re: Request onboarding session for new team,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us any deadlines we should be aware of and the name of the responsible administrator? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0250,CASE-0171,1,Reset multi-factor authentication for a user,"Hello support team,
+
+A user lost their phone and needed their multi-factor authentication reset.
+
+Best regards,
+Platform administrator"
+EM-0251,CASE-0172,1,Add five licenses,"Hi,
+
+We requested five additional user licenses for new team members.
+
+Kind regards,
+Customer success team"
+EM-0252,CASE-0173,1,Unlock a locked user account,"Dear support team,
+
+A user was locked out after too many login attempts and needed to be unlocked.
+
+Thank you in advance,
+Finance team"
+EM-0253,CASE-0174,1,Create a new user role,"Hello,
+
+We requested a new role for our quality assurance team.
+
+Many thanks,
+HR team"
+EM-0254,CASE-0175,1,Enable email-to-case for a new address,"Good morning,
+
+We requested email-to-case for our new returns inbox.
+
+Regards,
+Project team"
+EM-0255,CASE-0176,1,Increase attachment size limit,"Hello support team,
+
+We asked for the attachment size limit to be increased for our account.
+
+Best regards,
+IT administration"
+EM-0256,CASE-0177,1,Request invoice copy,"Hi,
+
+We needed a copy of last month's invoice for our records.
+
+Kind regards,
+Operations team"
+EM-0257,CASE-0178,1,Remove a former employee's access,"Dear support team,
+
+We requested that a former employee's access be removed immediately.
+
+Thank you in advance,
+Platform administrator"
+EM-0258,CASE-0179,1,Change account time zone,"Hello,
+
+We asked for our account time zone to be changed to Central European Time.
+
+Many thanks,
+Customer success team"
+EM-0259,CASE-0180,1,Activate sandbox for new project,"Good morning,
+
+We requested a new sandbox for a short-term project.
+
+Regards,
+Finance team"
+EM-0260,CASE-0181,1,Update company logo in emails,"Hello support team,
+
+We wanted our new logo used in all system emails.
+
+Best regards,
+HR team"
+EM-0261,CASE-0182,1,Add new country to address settings,"Hi,
+
+We requested that a new country be added to the address picklist.
+
+Kind regards,
+Project team"
+EM-0262,CASE-0183,1,Request API key for integration,"Dear support team,
+
+We needed a new API key for our reporting integration.
+
+Thank you in advance,
+IT administration"
+EM-0263,CASE-0184,1,Enable mobile app access,"Hello,
+
+We requested mobile app access for our field service team.
+
+Many thanks,
+Operations team"
+EM-0264,CASE-0185,1,Change billing contact email,"Good morning,
+
+We asked for invoices to be sent to a new billing email address.
+
+Regards,
+Platform administrator"
+EM-0265,CASE-0186,1,Request user activity report,"Hello support team,
+
+We needed a report of user logins for the past month.
+
+Best regards,
+Customer success team"
+EM-0266,CASE-0187,1,Restore a deleted report,"Hi,
+
+A user deleted an important report and we requested it to be restored.
+
+Kind regards,
+Finance team"
+EM-0267,CASE-0188,1,Add IP address to allow list,"Dear support team,
+
+We requested that a new office IP address be added to the allow list.
+
+Thank you in advance,
+HR team"
+EM-0268,CASE-0189,1,Refund to new bank account,"Hello,
+
+We have submitted a request regarding the following: refund to new bank account. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Many thanks,
+Project team"
+EM-0269,CASE-0190,1,Create shared mailbox integration,"Good morning,
+
+We requested a connection between the platform and our shared support mailbox.
+
+Regards,
+IT administration"
+EM-0270,CASE-0191,1,Extend trial of add-on module,"Hello support team,
+
+We asked for the trial of the forecasting module to be extended by two weeks.
+
+Best regards,
+Operations team"
+EM-0271,CASE-0192,1,Rename account in billing system,"Hi,
+
+We requested that our account name be updated after a company rebrand.
+
+Kind regards,
+Platform administrator"
+EM-0272,CASE-0193,1,Request new user training materials,"Dear support team,
+
+We asked for updated training materials for new users.
+
+Thank you in advance,
+Customer success team"
+EM-0273,CASE-0194,1,Deactivate unused integration,"Hello,
+
+We requested that an old integration be deactivated.
+
+Many thanks,
+Finance team"
+EM-0274,CASE-0195,1,Set up holiday support coverage,"Good morning,
+
+We requested information about support coverage during the holidays.
+
+Regards,
+HR team"
+EM-0275,CASE-0196,1,Add second administrator,"Hello support team,
+
+We requested administrator rights for a second team member.
+
+Best regards,
+Project team"
+EM-0276,CASE-0197,1,Change default currency,"Hi,
+
+We asked for the default currency of our account to be changed to euros.
+
+Kind regards,
+IT administration"
+EM-0277,CASE-0198,1,Enable read-only access for auditors,"Dear support team,
+
+We requested temporary read-only access for our external auditors.
+
+Thank you in advance,
+Operations team"
+EM-0278,CASE-0199,1,Request export of knowledge articles,"Hello,
+
+We needed an export of all our knowledge articles for a review.
+
+Many thanks,
+Platform administrator"
+EM-0279,CASE-0200,1,Update notification sender name,"Good morning,
+
+We wanted system emails to show our company name as the sender.
+
+Regards,
+Customer success team"
+EM-0280,CASE-0201,1,Advice on redesigning our case routing,"Hello support team,
+
+Our support team has grown to 60 agents and the current case routing no longer works well. Cases often go to agents without the right product knowledge, and urgent cases wait in general queues. We would like a consultant to review our routing setup and recommend a better structure. Please let us know what such a review would include, how long it takes and how many consultancy hours it would require.
+
+Best regards,
+Finance team"
+EM-0281,CASE-0201,2,Re: Advice on redesigning our case routing,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us your main goals for the engagement and the number of participants? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0282,CASE-0201,3,Re: Advice on redesigning our case routing,"Hi,
+
+Thank you for the quick reply. We have attached a short description of our goals and possible dates. We would appreciate an update as soon as possible.
+
+Thank you in advance,
+Finance team"
+EM-0283,CASE-0202,1,Consultancy on data migration from legacy CRM,"Hi,
+
+We plan to migrate customer data from our legacy CRM to the platform next quarter. The old system has about 15 years of data with many duplicates and inconsistent formats. We would like expert advice on how to plan the migration, which data to clean first and how to validate the result. Please send us a proposal for consultancy support and an estimate of the effort.
+
+Kind regards,
+HR team"
+EM-0284,CASE-0203,1,Review of payroll module configuration for compliance,"Dear support team,
+
+We have submitted a request regarding the following: review of payroll module configuration for compliance. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+Project team"
+EM-0285,CASE-0203,2,Re: Review of payroll module configuration for compliance,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the number of participants and the expected timeline? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0286,CASE-0204,1,Workshop on building management dashboards,"Hello,
+
+Our leadership team wants a set of dashboards for weekly business reviews, covering sales, support and customer satisfaction. Our internal team has limited experience with the reporting tools. We would like to book a workshop where a consultant helps us define the key metrics and build the first dashboards. Please suggest a format and the number of hours needed.
+
+Many thanks,
+IT administration"
+EM-0287,CASE-0204,2,Re: Workshop on building management dashboards,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us any existing documentation and your main goals for the engagement? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0288,CASE-0204,3,Re: Workshop on building management dashboards,"Good morning,
+
+As requested, we have attached a short description of our goals and possible dates. Is there anything else we should check on our side in the meantime?
+
+Best regards,
+IT administration"
+EM-0289,CASE-0205,1,Guidance on setting up a knowledge base strategy,"Good morning,
+
+We want to build a knowledge base for both our agents and our customers, but we are unsure how to structure it. We have many documents in different formats and no clear ownership. We would like a consultant to help us define categories, review processes and responsibilities for keeping articles up to date. Please send us an outline of how such an engagement would work.
+
+Regards,
+Operations team"
+EM-0290,CASE-0206,1,Assessment of our integration architecture,"Hello support team,
+
+We have connected eight systems to the platform over the years and the integrations are becoming difficult to maintain. Some use outdated authentication and some duplicate the same data. We would like an architecture assessment with recommendations for consolidation. Please let us know the scope, timeline and cost of such an assessment.
+
+Best regards,
+Platform administrator"
+EM-0291,CASE-0206,2,Re: Assessment of our integration architecture,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us your main goals for the engagement and the number of participants? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0292,CASE-0207,1,Consultancy on implementing AI agents for customer support,"Hi,
+
+We are considering an AI agent to handle first-level customer support requests. Before we start, we would like advice on which use cases are suitable, what data the agent needs and what risks we should consider. We also want to understand how to measure the agent's performance. Please propose a short consultancy engagement to help us prepare.
+
+Kind regards,
+Customer success team"
+EM-0293,CASE-0207,2,Re: Consultancy on implementing AI agents for customer support,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the preferred dates for a first call and any existing documentation? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0294,CASE-0207,3,Re: Consultancy on implementing AI agents for customer support,"Dear support team,
+
+Here are the details you asked for. We have attached a short description of our goals and possible dates. Please let us know if you need anything else.
+
+Many thanks,
+Customer success team"
+EM-0295,CASE-0208,1,Billing setup review after acquisition,"Dear support team,
+
+We have submitted a request regarding the following: billing setup review after acquisition. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+Finance team"
+EM-0296,CASE-0209,1,Help defining service level targets,"Hello,
+
+We want to introduce internal service level targets for our support team but do not know which targets are realistic. We have data on response and resolution times for the past year. We would like a consultant to analyse the data and recommend targets per case type and priority. Please let us know how many hours such an analysis would take.
+
+Many thanks,
+HR team"
+EM-0297,CASE-0209,2,Re: Help defining service level targets,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us any existing documentation and your main goals for the engagement? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0298,CASE-0210,1,Process review for customer onboarding,"Good morning,
+
+Our customer onboarding takes too long and involves many manual steps across sales, finance and support. We would like a consultant to map the current process and suggest which steps could be automated in the platform. We are especially interested in reducing the time from contract signature to first login. Please send us a proposal.
+
+Regards,
+Project team"
+EM-0299,CASE-0210,2,Re: Process review for customer onboarding,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us the expected timeline and the preferred dates for a first call? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0300,CASE-0210,3,Re: Process review for customer onboarding,"Hello support team,
+
+Just following up on this request. We have attached a short description of our goals and possible dates. This is still important for our team.
+
+Kind regards,
+Project team"
+EM-0301,CASE-0211,1,Advice on user permission structure,"Hello support team,
+
+Over time, our permission setup has become complicated with many individual exceptions. We are unsure who can see what and want to simplify the structure before an internal audit. We would like a consultant to review our roles and permission sets and recommend a cleaner model. Please let us know the expected effort and timeline.
+
+Best regards,
+IT administration"
+EM-0302,CASE-0212,1,Consultancy on regional office rollout,"Hi,
+
+We have submitted a request regarding the following: consultancy on regional office rollout. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+Operations team"
+EM-0303,CASE-0212,2,Re: Consultancy on regional office rollout,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us the preferred dates for a first call and any existing documentation? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0304,CASE-0213,1,Training plan for new administrators,"Dear support team,
+
+Two employees will take over platform administration from our current administrator. We would like a consultant to create a training plan and run hands-on sessions covering user management, configuration and troubleshooting. Please let us know how many sessions you recommend and whether they can be held remotely.
+
+Thank you in advance,
+Platform administrator"
+EM-0305,CASE-0213,2,Re: Training plan for new administrators,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the number of participants and the expected timeline? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0306,CASE-0213,3,Re: Training plan for new administrators,"Hello,
+
+Thank you. We have attached a short description of our goals and possible dates. Could you please give us an estimate of when this will be resolved?
+
+Regards,
+Platform administrator"
+EM-0307,CASE-0214,1,Advice on reducing storage usage,"Hello,
+
+Our storage usage is growing quickly and we would like to avoid buying more capacity. We believe many old attachments and duplicate files can be archived or removed. We would like a consultant to analyse our storage usage and recommend a retention approach. Please let us know the scope and cost of such an analysis.
+
+Many thanks,
+Customer success team"
+EM-0308,CASE-0215,1,Review of automation rules for performance,"Good morning,
+
+We have more than 100 automation rules and some record saves have become slow. We suspect that overlapping automations are causing the delays. We would like a consultant to review the automations and recommend which ones to combine or remove. Please send us an estimate of the effort required.
+
+Regards,
+Finance team"
+EM-0309,CASE-0215,2,Re: Review of automation rules for performance,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us the expected timeline and the preferred dates for a first call? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0310,CASE-0216,1,Guidance on reporting for regulatory requirements,"Hello support team,
+
+A new regulation requires us to report on complaint handling times every quarter. We would like advice on how to capture the necessary data in the platform and build the required reports. Please let us know whether a consultant with experience in this regulation is available and how many hours would be needed.
+
+Best regards,
+HR team"
+EM-0311,CASE-0216,2,Re: Guidance on reporting for regulatory requirements,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us your main goals for the engagement and the number of participants? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0312,CASE-0216,3,Re: Guidance on reporting for regulatory requirements,"Hi,
+
+Thank you for the quick reply. We have attached a short description of our goals and possible dates. We would appreciate an update as soon as possible.
+
+Thank you in advance,
+HR team"
+EM-0313,CASE-0217,1,Consultancy for HR data setup and access,"Hi,
+
+We have submitted a request regarding the following: consultancy for HR data setup and access. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+Project team"
+EM-0314,CASE-0218,1,Strategy session on customer portal improvements,"Dear support team,
+
+Our customers rarely use the self-service portal and contact our support team instead. We would like a strategy session with a consultant to understand why and to plan improvements. We can share usage statistics and customer feedback in advance. Please suggest a date and the format of the session.
+
+Thank you in advance,
+IT administration"
+EM-0315,CASE-0218,2,Re: Strategy session on customer portal improvements,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us the number of participants and the expected timeline? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0316,CASE-0219,1,Advice on data quality monitoring,"Hello,
+
+We regularly find incomplete and inconsistent customer records, which cause problems in our reports and integrations. We would like a consultant to help us set up data quality rules and monitoring. We are especially interested in duplicate detection and mandatory field checks. Please send us a proposal for this work.
+
+Many thanks,
+Operations team"
+EM-0317,CASE-0219,2,Re: Advice on data quality monitoring,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us any existing documentation and your main goals for the engagement? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0318,CASE-0219,3,Re: Advice on data quality monitoring,"Good morning,
+
+As requested, we have attached a short description of our goals and possible dates. Is there anything else we should check on our side in the meantime?
+
+Best regards,
+Operations team"
+EM-0319,CASE-0220,1,Review of our disaster recovery procedures,"Good morning,
+
+Our management asked us to review how we would recover if the platform or our integrations failed. We would like a consultant to review our backup, export and recovery procedures and identify gaps. Please let us know what such a review includes and how long it would take.
+
+Regards,
+Platform administrator"
+EM-0320,CASE-0221,1,Request for consultancy rates,"Hello support team,
+
+We asked for the current hourly rates for consultancy services.
+
+Best regards,
+Customer success team"
+EM-0321,CASE-0222,1,Booking a one-hour advisory call,"Hi,
+
+We wanted to book a one-hour call to discuss our reporting setup.
+
+Kind regards,
+Finance team"
+EM-0322,CASE-0223,1,Question about remaining consultancy hours,"Dear support team,
+
+We asked how many prepaid consultancy hours remain in our package.
+
+Thank you in advance,
+HR team"
+EM-0323,CASE-0224,1,Follow-up on workshop materials,"Hello,
+
+We requested the slides from last week's configuration workshop.
+
+Many thanks,
+Project team"
+EM-0324,CASE-0225,1,Advice on naming conventions,"Good morning,
+
+We asked for advice on naming conventions for custom fields.
+
+Regards,
+IT administration"
+EM-0325,CASE-0226,1,Rescheduling a consultancy session,"Hello support team,
+
+We needed to move our consultancy session to the following week.
+
+Best regards,
+Operations team"
+EM-0326,CASE-0227,1,Request for best practice guide,"Hi,
+
+We asked for a best practice guide on case management.
+
+Kind regards,
+Platform administrator"
+EM-0327,CASE-0228,1,Recommendation for report folder structure,"Dear support team,
+
+We wanted advice on organizing report folders for different teams.
+
+Thank you in advance,
+Customer success team"
+EM-0328,CASE-0229,1,Short review of email templates,"Hello,
+
+We asked a consultant to review our customer email templates.
+
+Many thanks,
+Finance team"
+EM-0329,CASE-0230,1,Question about consultant availability,"Good morning,
+
+We asked whether a consultant is available in January.
+
+Regards,
+HR team"
+EM-0330,CASE-0231,1,Advice on picklist cleanup,"Hello support team,
+
+We wanted advice on cleaning up unused picklist values.
+
+Best regards,
+Project team"
+EM-0331,CASE-0232,1,Feedback on dashboard design,"Hi,
+
+We requested feedback on a draft dashboard for our sales team.
+
+Kind regards,
+IT administration"
+EM-0332,CASE-0233,1,Clarification of consultancy invoice,"Dear support team,
+
+We asked for a breakdown of hours on our latest consultancy invoice.
+
+Thank you in advance,
+Operations team"
+EM-0333,CASE-0234,1,Recommendation for testing approach,"Hello,
+
+We wanted advice on testing configuration changes before release.
+
+Many thanks,
+Platform administrator"
+EM-0334,CASE-0235,1,Session summary request,"Good morning,
+
+We requested a written summary of the last advisory session.
+
+Regards,
+Customer success team"
+EM-0335,CASE-0236,1,Advice on user adoption,"Hello support team,
+
+We asked for ideas to improve user adoption of the platform.
+
+Best regards,
+Finance team"
+EM-0336,CASE-0237,1,Prepaid hours top-up,"Hi,
+
+We wanted to purchase an additional package of 20 consultancy hours.
+
+Kind regards,
+HR team"
+EM-0337,CASE-0238,1,Question about remote workshops,"Dear support team,
+
+We asked whether workshops can be held fully online.
+
+Thank you in advance,
+Project team"
+EM-0338,CASE-0239,1,Advice on field history tracking,"Hello,
+
+We wanted to know which fields should have history tracking enabled.
+
+Many thanks,
+IT administration"
+EM-0339,CASE-0240,1,Refund for cancelled workshop,"Good morning,
+
+We have submitted a request regarding the following: refund for cancelled workshop. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Regards,
+Operations team"
+EM-0340,CASE-0241,1,Recommendation for integration tool,"Hello support team,
+
+We asked which integration tool fits our needs best.
+
+Best regards,
+Platform administrator"
+EM-0341,CASE-0242,1,Advice on data retention settings,"Hi,
+
+We wanted advice on how long to keep closed cases.
+
+Kind regards,
+Customer success team"
+EM-0342,CASE-0243,1,Review of approval process design,"Dear support team,
+
+We asked a consultant to review the design of our discount approval process.
+
+Thank you in advance,
+Finance team"
+EM-0343,CASE-0244,1,Request for consultant's CV,"Hello,
+
+Our procurement team requested the CV of the assigned consultant.
+
+Many thanks,
+HR team"
+EM-0344,CASE-0245,1,Question about on-site visit costs,"Good morning,
+
+We asked about travel costs for an on-site consultancy visit.
+
+Regards,
+Project team"
+EM-0345,CASE-0246,1,Advice on mobile app rollout,"Hello support team,
+
+We wanted advice on rolling out the mobile app to field staff.
+
+Best regards,
+IT administration"
+EM-0346,CASE-0247,1,Follow-up questions after training,"Hi,
+
+Our administrators had a few follow-up questions after the training session.
+
+Kind regards,
+Operations team"
+EM-0347,CASE-0248,1,Recommendation for sandbox strategy,"Dear support team,
+
+We asked how many test environments we should maintain.
+
+Thank you in advance,
+Platform administrator"
+EM-0348,CASE-0249,1,Advice on report scheduling,"Hello,
+
+We wanted advice on which reports to schedule for weekly delivery.
+
+Many thanks,
+Customer success team"
+EM-0349,CASE-0250,1,Closing of consultancy project,"Good morning,
+
+We confirmed that the consultancy project was completed and could be closed.
+
+Regards,
+Finance team"
+EM-0350,CASE-0251,1,Request for access to personal data held about a former employee,"Hello support team,
+
+A former employee of our company has asked us for a copy of all personal data stored about them, including data stored in the platform. We need to respond within one month. Please let us know how we can export all records, activity logs and files linked to this person. We would also like to understand whether data stored in backups is included in such a request.
+
+Best regards,
+HR team"
+EM-0351,CASE-0251,2,Re: Request for access to personal data held about a former employee,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the date the request was received and which records are concerned? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0352,CASE-0252,1,Erasure request from a customer contact,"Hi,
+
+One of our customers' contacts has asked us to delete all their personal data. The contact appears in several cases, emails and meeting notes. We need to know whether deleting the contact record also removes the personal data in related records and attachments. Please explain how to carry out a complete erasure and how we can document it for our records.
+
+Kind regards,
+Project team"
+EM-0353,CASE-0252,2,Re: Erasure request from a customer contact,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us how the requester's identity was verified and the type of request? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0354,CASE-0252,3,Re: Erasure request from a customer contact,"Dear support team,
+
+Here are the details you asked for. We have attached the requested details about the request. Please let us know if you need anything else.
+
+Many thanks,
+Project team"
+EM-0355,CASE-0253,1,Identity verification for data access request,"Dear support team,
+
+We have submitted a request regarding the following: identity verification for data access request. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+IT administration"
+EM-0356,CASE-0254,1,Data portability request in machine-readable format,"Hello,
+
+A user has asked for their personal data in a structured, machine-readable format so they can transfer it to another provider. We can export reports as spreadsheets, but we are unsure whether this meets the requirements. Please explain which export formats are available and whether the export can include related activity history. We need to respond within the legal deadline.
+
+Many thanks,
+Operations team"
+EM-0357,CASE-0254,2,Re: Data portability request in machine-readable format,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us the type of request and the date the request was received? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0358,CASE-0255,1,Request to correct inaccurate personal data,"Good morning,
+
+A contact informed us that their name and job title are stored incorrectly in our records and in several automated emails. They asked us to correct the data everywhere it appears. We updated the contact record, but the old values still appear in historical emails and some reports. Please advise how to handle the correction in records that cannot be edited.
+
+Regards,
+Platform administrator"
+EM-0359,CASE-0255,2,Re: Request to correct inaccurate personal data,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us any deadline already communicated to the requester and how the requester's identity was verified? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0360,CASE-0255,3,Re: Request to correct inaccurate personal data,"Hello support team,
+
+Just following up on this request. We have attached the requested details about the request. This is still important for our team.
+
+Kind regards,
+Platform administrator"
+EM-0361,CASE-0256,1,Objection to processing for marketing purposes,"Hello support team,
+
+A contact has objected to the use of their data for marketing purposes and asked us to stop sending them newsletters. They still want to receive service notifications related to their open cases. Please explain how to record the objection in the platform so that it is respected by all marketing automations. We also want to make sure the contact is not added to future campaigns.
+
+Best regards,
+Customer success team"
+EM-0362,CASE-0257,1,Request to restrict processing during a dispute,"Hi,
+
+A contact disputes the accuracy of their data and has asked us to restrict processing until the matter is resolved. We need to keep the data but must not use it in our usual processes. Please let us know whether the platform supports marking a record as restricted and how this affects automations, reports and integrations.
+
+Kind regards,
+Finance team"
+EM-0363,CASE-0257,2,Re: Request to restrict processing during a dispute,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us how the requester's identity was verified and the type of request? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0364,CASE-0258,1,Erasure request including payment details,"Dear support team,
+
+We have submitted a request regarding the following: erasure request including payment details. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Thank you in advance,
+HR team"
+EM-0365,CASE-0258,2,Re: Erasure request including payment details,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us which records are concerned and any deadline already communicated to the requester? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0366,CASE-0258,3,Re: Erasure request including payment details,"Hello,
+
+Thank you. We have attached the requested details about the request. Could you please give us an estimate of when this will be resolved?
+
+Regards,
+HR team"
+EM-0367,CASE-0259,1,Access request covering call recordings,"Hello,
+
+A contact has requested a copy of all personal data, including recordings of phone calls with our support team. The recordings are linked to cases through a telephony integration. We are unsure whether the recordings are stored in the platform or with the telephony provider. Please clarify where the recordings are stored and how we can include them in our response.
+
+Many thanks,
+Project team"
+EM-0368,CASE-0260,1,Deletion of personal data from attachments,"Good morning,
+
+We need to remove a contact's personal data from attachments in several cases following an erasure request. The attachments include signed forms and screenshots. Deleting the files would remove information that we need for warranty purposes. Please advise whether there is a way to redact personal data in attachments or whether the files must be deleted entirely.
+
+Regards,
+IT administration"
+EM-0369,CASE-0260,2,Re: Deletion of personal data from attachments,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us any deadline already communicated to the requester and how the requester's identity was verified? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0370,CASE-0261,1,Request for information about data processing,"Hello support team,
+
+A customer contact has asked us which of their personal data we process, for what purposes and with whom it is shared. We can describe our own purposes, but we need confirmation from you about the sub-processors involved in providing the platform. Please send us the current list of sub-processors and where the data is stored.
+
+Best regards,
+Operations team"
+EM-0371,CASE-0261,2,Re: Request for information about data processing,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the date the request was received and which records are concerned? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0372,CASE-0261,3,Re: Request for information about data processing,"Hi,
+
+Thank you for the quick reply. We have attached the requested details about the request. We would appreciate an update as soon as possible.
+
+Thank you in advance,
+Operations team"
+EM-0373,CASE-0262,1,Erasure request for a contact with a home address on file,"Hi,
+
+We have submitted a request regarding the following: erasure request for a contact with a home address on file. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+Platform administrator"
+EM-0374,CASE-0263,1,Request from a data protection authority,"Dear support team,
+
+We received a letter from a data protection authority asking how we handled a complaint about a data access request. They want to know when the request was received, what data was provided and when. Please help us retrieve the activity history for the related case and confirm whether the platform keeps a log of exports. We need to reply within two weeks.
+
+Thank you in advance,
+Customer success team"
+EM-0375,CASE-0263,2,Re: Request from a data protection authority,"Hello,
+
+Thank you for reaching out. We have reviewed your request and need a few more details before we can continue. To help us proceed, could you please send us which records are concerned and any deadline already communicated to the requester? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0376,CASE-0264,1,Bulk erasure of inactive contacts,"Hello,
+
+As part of our data retention policy, we want to delete contacts who have had no activity for more than five years. This applies to about 12,000 contacts. Please advise how to perform a bulk erasure safely, including related records, and how to make sure the contacts are not restored by integrations. We would also like to keep a record of what was deleted.
+
+Many thanks,
+Finance team"
+EM-0377,CASE-0264,2,Re: Bulk erasure of inactive contacts,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us the type of request and the date the request was received? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0378,CASE-0264,3,Re: Bulk erasure of inactive contacts,"Good morning,
+
+As requested, we have attached the requested details about the request. Is there anything else we should check on our side in the meantime?
+
+Best regards,
+Finance team"
+EM-0379,CASE-0265,1,Clarification of deadline for responding to a request,"Good morning,
+
+We received a data subject request on the 28th of last month but only noticed it this week because it was sent to a general mailbox. We would like to know how to log the original receipt date in the case and how the response deadline is calculated. Please also advise whether the deadline can be extended for complex requests.
+
+Regards,
+HR team"
+EM-0380,CASE-0266,1,Access request from an employee's legal representative,"Hello support team,
+
+A lawyer representing one of our employees has requested access to all personal data we hold about the employee. They have provided a signed authorization. Please advise how to verify that the authorization is valid and whether the data can be sent directly to the lawyer. We also want to know which records in the platform should be included.
+
+Best regards,
+Project team"
+EM-0381,CASE-0266,2,Re: Access request from an employee's legal representative,"Hello,
+
+Thank you for contacting us about this. We have registered your request and assigned it to the responsible team. To help us proceed, could you please send us the date the request was received and which records are concerned? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0382,CASE-0267,1,Erasure and identity check for a former contractor,"Hi,
+
+We have submitted a request regarding the following: erasure and identity check for a former contractor. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Kind regards,
+IT administration"
+EM-0383,CASE-0267,2,Re: Erasure and identity check for a former contractor,"Hello,
+
+Thank you for your message. Our team is looking into this now. To help us proceed, could you please send us how the requester's identity was verified and the type of request? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0384,CASE-0267,3,Re: Erasure and identity check for a former contractor,"Dear support team,
+
+Here are the details you asked for. We have attached the requested details about the request. Please let us know if you need anything else.
+
+Many thanks,
+IT administration"
+EM-0385,CASE-0268,1,Data subject request received through the customer portal,"Dear support team,
+
+A contact submitted a data subject request through our customer portal, but the request was created as a normal support case without any special handling. We want requests like this to be recognised and routed to our privacy team automatically. Please advise how we can identify and route data subject requests from the portal.
+
+Thank you in advance,
+Operations team"
+EM-0386,CASE-0269,1,Request to stop automated decision-making,"Hello,
+
+A contact has asked us not to use automated decision-making for their cases, such as automatic prioritisation and routing. They want a person to review their requests. Please let us know whether automated rules can be disabled for an individual contact and how to document this preference.
+
+Many thanks,
+Platform administrator"
+EM-0387,CASE-0269,2,Re: Request to stop automated decision-making,"Hello,
+
+We have received your request and started the investigation. To help us proceed, could you please send us the type of request and the date the request was received? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0388,CASE-0270,1,Confirmation of deletion requested by a contact,"Good morning,
+
+We deleted a contact's personal data last month after an erasure request. The contact now asks for written confirmation that all data, including backups, has been deleted. Please confirm how long data remains in backups and whether you can provide a deletion certificate that we can forward to the contact.
+
+Regards,
+Customer success team"
+EM-0389,CASE-0270,2,Re: Confirmation of deletion requested by a contact,"Hello,
+
+Thank you for the detailed description. We are checking this with the responsible specialists. To help us proceed, could you please send us any deadline already communicated to the requester and how the requester's identity was verified? We will update this case as soon as we have more information.
+
+Kind regards,
+Customer Support"
+EM-0390,CASE-0270,3,Re: Confirmation of deletion requested by a contact,"Hello support team,
+
+Just following up on this request. We have attached the requested details about the request. This is still important for our team.
+
+Kind regards,
+Customer success team"
+EM-0391,CASE-0271,1,Copy of personal data for a contact,"Hello support team,
+
+A contact requested a copy of their personal data, which we needed to export.
+
+Best regards,
+Finance team"
+EM-0392,CASE-0272,1,Unsubscribe request,"Hi,
+
+A contact asked to be removed from all marketing emails.
+
+Kind regards,
+HR team"
+EM-0393,CASE-0273,1,Correction of email address,"Dear support team,
+
+A contact asked us to correct their email address in our records.
+
+Thank you in advance,
+Project team"
+EM-0394,CASE-0274,1,Deletion of a test contact,"Hello,
+
+We wanted to permanently delete a test contact created with real-looking data.
+
+Many thanks,
+IT administration"
+EM-0395,CASE-0275,1,Question about data storage location,"Good morning,
+
+A contact asked in which country their data is stored.
+
+Regards,
+Operations team"
+EM-0396,CASE-0276,1,Removal of personal phone number,"Hello support team,
+
+A contact asked us to remove their personal mobile number from their record.
+
+Best regards,
+Platform administrator"
+EM-0397,CASE-0277,1,Request for privacy notice,"Hi,
+
+A contact asked for our current privacy notice.
+
+Kind regards,
+Customer success team"
+EM-0398,CASE-0278,1,Confirmation of data deletion,"Dear support team,
+
+A former contact asked for confirmation that their data had been deleted.
+
+Thank you in advance,
+Finance team"
+EM-0399,CASE-0279,1,Erasure of former employee profile,"Hello,
+
+We needed to delete the profile of an employee who left three years ago.
+
+Many thanks,
+HR team"
+EM-0400,CASE-0280,1,Update of consent preferences,"Good morning,
+
+A contact asked to update their consent for newsletters.
+
+Regards,
+Project team"
+EM-0401,CASE-0281,1,Request for retention period information,"Hello support team,
+
+A contact asked how long their data is kept.
+
+Best regards,
+IT administration"
+EM-0402,CASE-0282,1,Removal of photo from profile,"Hi,
+
+A user asked us to remove their profile photo.
+
+Kind regards,
+Operations team"
+EM-0403,CASE-0283,1,Correction of job title,"Dear support team,
+
+A contact asked us to correct their job title in our records.
+
+Thank you in advance,
+Platform administrator"
+EM-0404,CASE-0284,1,Export of activity history,"Hello,
+
+A contact requested an export of their interaction history with our support team.
+
+Many thanks,
+Customer success team"
+EM-0405,CASE-0285,1,Request to delete call recording,"Good morning,
+
+A contact asked us to delete a recording of a phone call.
+
+Regards,
+Finance team"
+EM-0406,CASE-0286,1,Data access request forwarded by partner,"Hello support team,
+
+A partner forwarded a data access request from one of their employees.
+
+Best regards,
+HR team"
+EM-0407,CASE-0287,1,Erasure of duplicate contact data,"Hi,
+
+A contact asked us to delete outdated duplicate entries of their details.
+
+Kind regards,
+Project team"
+EM-0408,CASE-0288,1,Withdrawal of consent for surveys,"Dear support team,
+
+A contact asked not to receive satisfaction surveys anymore.
+
+Thank you in advance,
+IT administration"
+EM-0409,CASE-0289,1,Request to delete bank details,"Hello,
+
+We have submitted a request regarding the following: request to delete bank details. All the necessary details are included in the case description. Please let us know if you need any further information.
+
+Many thanks,
+Operations team"
+EM-0410,CASE-0290,1,Question about sub-processors,"Good morning,
+
+A contact asked which third parties process their data.
+
+Regards,
+Platform administrator"
+EM-0411,CASE-0291,1,Removal from mailing list after contract end,"Hello support team,
+
+A former customer asked to be removed from all mailing lists.
+
+Best regards,
+Customer success team"
+EM-0412,CASE-0292,1,Access request for chat logs,"Hi,
+
+A contact requested copies of their chat conversations with our support.
+
+Kind regards,
+Finance team"
+EM-0413,CASE-0293,1,Correction of postal address,"Dear support team,
+
+A contact asked us to update their postal address.
+
+Thank you in advance,
+HR team"
+EM-0414,CASE-0294,1,Deletion of uploaded documents,"Hello,
+
+A contact asked us to delete documents they uploaded to the portal.
+
+Many thanks,
+Project team"
+EM-0415,CASE-0295,1,Request for data processing agreement,"Good morning,
+
+A customer asked for a copy of our data processing agreement.
+
+Regards,
+IT administration"
+EM-0416,CASE-0296,1,Restriction of profiling,"Hello support team,
+
+A contact asked us not to use their data for customer segmentation.
+
+Best regards,
+Operations team"
+EM-0417,CASE-0297,1,Clarification of request status,"Hi,
+
+A contact asked about the status of their earlier data access request.
+
+Kind regards,
+Platform administrator"
+EM-0418,CASE-0298,1,Removal of personal data from case comments,"Dear support team,
+
+A contact asked us to remove their personal phone number from case comments.
+
+Thank you in advance,
+Customer success team"
+EM-0419,CASE-0299,1,Request to anonymize historical cases,"Hello,
+
+A former contact asked us to anonymize their old support cases.
+
+Many thanks,
+Finance team"
+EM-0420,CASE-0300,1,Confirmation of objection to processing,"Good morning,
+
+A contact asked for confirmation that their objection to marketing had been recorded.
+
+Regards,
+HR team"

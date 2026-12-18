@@ -1,0 +1,113 @@
+# Synthetic dataset for the thesis experiment
+# Generates 40 accounts (36 + 4 duplicates), 120 contacts (108 + 12 duplicates),
+# 300 cases, 420 emails and 60 knowledge articles with known, predefined defects.
+- plugin: snowfakery.standard_plugins.datasets.Dataset
+# ---------------- Accounts with contacts and cases
+- object: Account
+  nickname: acc
+  count: 36
+  fields:
+    __n: ${{id}}
+    ThesisExternalID__c: ${{ "ACC-%04d" % (__n|int) }}
+    Name: ${{fake.company}}
+    __domain: ${{fake.domain_word}}.example
+  friends:
+    # Defect: duplicate accounts (same name as ACC-0001..0004, no related records)
+    - object: AccountDuplicate
+      count: ${{ 1 if (acc.__n|int) <= 4 else 0 }}
+      fields:
+        __n: ${{36 + id}}
+        ThesisExternalID__c: ${{ "ACC-%04d" % (__n|int) }}
+        Name: ${{acc.Name}}
+    # Regular contacts: 6 accounts x 2, 24 x 3, 6 x 4 = 108
+    - object: Contact
+      nickname: con
+      count: ${{ 2 if (acc.__n|int) <= 6 else (3 if (acc.__n|int) <= 30 else 4) }}
+      fields:
+        __n: ${{id}}
+        ThesisExternalID__c: ${{ "CON-%04d" % (__n|int) }}
+        Account.ThesisExternalID__c: ${{acc.ThesisExternalID__c}}
+        FirstName: ${{fake.first_name}}
+        LastName: ${{fake.last_name}}
+        Email: ${{ (FirstName ~ "." ~ LastName)|lower|replace(" ", "")|replace("'", "") }}@${{acc.__domain}}
+        Title: ${{fake.job}}
+        __area: ${{ ["212", "312"][((__n|int) - 1) // 100] }}
+        __line: ${{ "%04d" % (100 + (((__n|int) - 1) % 100)) }}
+        # Defect: inconsistent phone formats for CON-0013..CON-0030
+        Phone: >-
+          ${{ ("1 " ~ __area ~ " 555 " ~ __line) if 13 <= (__n|int) <= 21
+              else (("(" ~ __area ~ ") 555-" ~ __line) if 22 <= (__n|int) <= 30
+              else ("+1 " ~ __area ~ " 555 " ~ __line)) }}
+        # CON-0001..0006 newer than their duplicate, CON-0007..0012 older
+        LastUpdated__c: ${{ "2026-10-15" if (__n|int) <= 6 else ("2025-03-10" if (__n|int) <= 12 else "2026-01-20") }}
+      friends:
+        # Defect: duplicate contacts sharing the email of CON-0001..CON-0012
+        - object: ContactDuplicate
+          count: ${{ 1 if (con.__n|int) <= 12 else 0 }}
+          fields:
+            __n: ${{108 + id}}
+            ThesisExternalID__c: ${{ "CON-%04d" % (__n|int) }}
+            Account.ThesisExternalID__c: ${{acc.ThesisExternalID__c}}
+            FirstName: ${{con.FirstName}}
+            LastName: ${{con.LastName}}
+            Email: ${{con.Email}}
+            Title: ${{fake.job}}
+            Phone: ${{ "+1 415 555 " ~ ("%04d" % (100 + (con.__n|int))) }}
+            LastUpdated__c: ${{ "2025-03-10" if (con.__n|int) <= 6 else "2026-10-15" }}
+        # Cases: 12 contacts x 1, 30 x 2, 36 x 3, 30 x 4 = 300
+        - object: Case
+          count: ${{ 1 if (con.__n|int) <= 12 else (2 if (con.__n|int) <= 42 else (3 if (con.__n|int) <= 78 else 4)) }}
+          fields:
+            __row:
+              Dataset.shuffle:
+                dataset: case_texts.csv
+            ThesisExternalID__c: ${{__row.ThesisExternalID}}
+            Account.ThesisExternalID__c: ${{acc.ThesisExternalID__c}}
+            Contact.ThesisExternalID__c: ${{con.ThesisExternalID__c}}
+            Subject: ${{__row.Subject}}
+            Description: ${{__row.Description}}
+            Type: ${{__row.Type}}
+            Status: ${{ "Closed" if __row.CaseStatus == "Closed" else ("New" if (__row.ThesisExternalID[-1]|int) % 2 == 0 else "Working") }}
+            Origin:
+              random_choice:
+                Email: 50%
+                Web: 30%
+                Phone: 20%
+            Priority:
+              random_choice:
+                Medium: 50%
+                Low: 30%
+                High: 20%
+
+# ---------------- Emails (linked to cases through the case external ID)
+- object: EmailMessage
+  for_each:
+    var: em
+    value:
+      Dataset.iterate:
+        dataset: email_texts.csv
+  fields:
+    ThesisExternalID__c: ${{em.ThesisExternalID}}
+    Parent.ThesisExternalID__c: ${{em.CaseExternalID}}
+    Subject: ${{em.Subject}}
+    TextBody: ${{em.TextBody}}
+    __seq: ${{em.Sequence}}
+    Incoming: ${{ "false" if em.Sequence|int == 2 else "true" }}
+    Status: "1"
+
+# ---------------- Knowledge articles
+- object: Knowledge__kav
+  for_each:
+    var: ka
+    value:
+      Dataset.iterate:
+        dataset: article_texts.csv
+  fields:
+    ThesisExternalID__c: ${{ka.ThesisExternalID}}
+    Title: ${{ka.Title}}
+    UrlName: ${{ka.UrlName}}
+    Summary: ${{ka.Summary}}
+    BodyContent__c: ${{ "<p>" ~ (ka.BodyContent.split("\n\n")|join("</p><p>")) ~ "</p>" }}
+    ValidFrom__c: ${{ka.ValidFrom}}
+    ValidTo__c: ${{ka.ValidTo}}
+    Language: en_US
